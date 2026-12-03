@@ -14,7 +14,7 @@
     <td width="100%">
       <b>Hi, I'm Athena!</b>
       <br></br>
-      I'm an Electrical Engineering student at Purdue University interested in embedded systems and circuit design. Currently, I'm working on Medical Symptom Analyzer for Purdue EPICS as well as sRGB Image Processor.
+      I'm an Electrical Engineering student at Purdue University interested in embedded systems and circuit design. Currently, I'm designing a portable AI-assisted heart rate monitor using the ESP32 and MAX30102.
       <br></br>
       Fun fact: My favorite video game is Needy Streamer Overload (this GitHub profile is based on it)!
       <br></br>
